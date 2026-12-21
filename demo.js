@@ -1,22 +1,5 @@
 (() => {
   const get = id => document.getElementById(id);
-  const release = window.proTimerLaunch || {};
-  for (const name of ['mac', 'windows', 'pending']) {
-    if (release[name]) get(name).textContent = release[name];
-  }
-  for (const [url, label] of [[release.gumroad, 'Gumroad'], [release.itch, 'itch.io']]) {
-    if (!url || !url.startsWith('https://')) continue;
-    const link = document.createElement('a');
-    link.href = url;
-    link.className = 'button';
-    link.textContent = 'Get it on ' + label + ' ↗';
-    get('stores').append(link);
-  }
-  if (get('stores').childElementCount) {
-    get('pending').hidden = true;
-    get('release').textContent = 'Before you buy';
-    document.querySelectorAll('[data-action]').forEach(node => node.textContent = 'Get ProTimer');
-  }
   get('watch').addEventListener('click', event => {
     event.preventDefault();
     const player = get('promo');

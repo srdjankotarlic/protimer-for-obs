@@ -2,6 +2,8 @@
 
 A timer source and control dock for OBS Studio. Run up to three timers, give a speaker another minute and advance your rundown without putting controls on the program feed.
 
+**0.4.0 prerelease · US$6** &nbsp; [Gumroad](https://kotagimna.gumroad.com/l/protimer-for-obs) · [itch.io](https://srdjankotarlic.itch.io/protimer-for-obs)
+
 [See the 18-second demo and try the browser preview](https://srdjankotarlic.github.io/protimer-for-obs/)
 
 [Installation, routing and recovery guide](SETUP.md)
@@ -31,9 +33,10 @@ The Mac prerelease targets Apple Silicon and has been tested locally with OBS St
 Windows x64 prerelease. Automated installation, upgrade, OBS and uninstall checks passed on Windows Server 2022 x64 with OBS Studio 33.0.2. The installer is unsigned. Your system may block installation. Rehearse with your own scene collection before using ProTimer live.
 
 ProTimer for OBS is independent of OBS Studio and separate from standalone ProTimer.
+
 ### Test conditions
 
-The Windows Server test machine used software rendering. During a three-source recording at 960 × 540, OBS reported 150 delayed frames out of 428. All three timers advanced during playback. Performance with a dedicated Windows GPU remains unverified. Rehearse on the computer that will run the event.
+The Windows Server test machine used software rendering. During a three-source recording at 960 × 540, OBS reported 150 delayed frames out of 428. All three timers advanced during playback. A second Windows Server machine recorded three standard OBS text sources, three ProTimer inputs and one combined ProTimer input twice each. OBS reported two rendering delays in 958 frames with standard text and none across 1,914 ProTimer frames. All three configurations experienced some encoder skips. The machines and workloads differed. Performance with a dedicated Windows GPU remains unverified. Rehearse on the computer that will run the event.
 
 The $6 purchase includes both installer packages and the matching source archive. [Verify download checksums](SHA256SUMS.txt).
 

@@ -16,15 +16,17 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/mark.svg">
 <link rel="stylesheet" href="style.css">
-<script defer src="launch.js"></script>
-<script defer src="demo.js"></script>
+<script defer src="demo.js?v=040"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ProTimer for OBS","operatingSystem":"macOS (Apple Silicon), Windows x64","softwareVersion":"0.4.0","applicationCategory":"MultimediaApplication","softwareRequirements":"OBS Studio 33.0.2","offers":[{"@type":"Offer","url":"https://kotagimna.gumroad.com/l/protimer-for-obs","price":"6.00","priceCurrency":"USD"},{"@type":"Offer","url":"https://srdjankotarlic.itch.io/protimer-for-obs","price":"6.00","priceCurrency":"USD"}]}
+</script>
 </head>
 <body id="top">
 <header class="wrap bar">
   <a class="brand" href="#top"><img src="assets/mark.svg" width="31" height="31" alt=""><span><b>ProTimer</b> for OBS</span></a>
   <nav aria-label="Main">
     <a href="#film">Video</a><a href="#setup">Setup</a><a href="#faq">FAQ</a>
-    <a class="purchase" href="#price"><span data-action>Availability</span> · $6</a>
+    <a class="purchase" href="#price">Get ProTimer · $6</a>
   </nav>
 </header>
 <main>
@@ -35,7 +37,7 @@
     <p>Give a speaker another minute without stopping the countdown. Keep the controls in OBS and the timer on the program feed.</p>
     <div class="actions">
       <a class="button" id="watch" href="#film"><svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M3 1l12 7L3 15z"/></svg>Watch the demo <span>18s</span></a>
-      <a class="more" href="#price"><span data-action>Availability</span> · $6 <span aria-hidden="true">↓</span></a>
+      <a class="more" href="#price">Get ProTimer · $6 <span aria-hidden="true">↓</span></a>
     </div>
   </div>
   <div class="sim" hidden>
@@ -105,15 +107,17 @@
 <section class="wrap price" id="price">
   <div><div class="label">ProTimer for OBS</div><h2>US$6</h2></div>
   <div>
-    <div class="label" id="release">Availability</div>
+    <div class="label" id="release">Before you buy</div>
     <p><strong>One purchase covers Mac and Windows.</strong></p>
     <p id="mac">Mac prerelease for Apple Silicon. Tested locally with OBS Studio 33.0.2. No Apple Developer ID signature or notarization.</p>
     <p id="windows">Windows x64 prerelease. Automated installation, upgrade, OBS and uninstall checks passed on Windows Server 2022 x64 with OBS Studio 33.0.2. The installer is unsigned.</p>
-    <p>Software rendering on the Windows test machine caused delayed frames during recording. Performance with a dedicated Windows GPU remains unverified.</p>
+    <p>One Windows test with software rendering showed frame delays. Four follow-up ProTimer recordings on a second machine had no rendering delays. Dedicated Windows GPU performance remains unverified.</p>
     <p><a href="https://github.com/srdjankotarlic/protimer-for-obs/blob/main/SETUP.md">Installation and rehearsal guide ↗</a> · <a href="SHA256SUMS.txt">File checksums</a></p>
     <p>Your system may block installation. Test the plugin in a rehearsal scene before production use.</p>
-    <p id="pending">Store links will appear here when the installers are available.</p>
-    <div id="stores"></div>
+    <div id="stores">
+      <a class="button" href="https://kotagimna.gumroad.com/l/protimer-for-obs">Get it on Gumroad ↗</a>
+      <a class="button" href="https://srdjankotarlic.itch.io/protimer-for-obs">Get it on itch.io ↗</a>
+    </div>
   </div>
 </section>
 </main>
