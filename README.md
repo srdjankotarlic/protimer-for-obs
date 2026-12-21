@@ -31,3 +31,10 @@ The Mac prerelease targets Apple Silicon and has been tested locally with OBS St
 Windows x64 prerelease. Automated installation, upgrade, OBS and uninstall checks passed on Windows Server 2022 x64 with OBS Studio 33.0.2. The installer is unsigned. Your system may block installation. Rehearse with your own scene collection before using ProTimer live.
 
 ProTimer for OBS is independent of OBS Studio and separate from standalone ProTimer.
+### Test conditions
+
+The Windows Server test machine used software rendering. During a three-source recording at 960 × 540, OBS reported 150 delayed frames out of 428. All three timers advanced during playback. Performance with a dedicated Windows GPU remains unverified. Rehearse on the computer that will run the event.
+
+The $6 purchase includes both installer packages and the matching source archive. [Verify download checksums](SHA256SUMS.txt).
+
+[Watch the independent timer walkthrough](https://srdjankotarlic.github.io/protimer-for-obs/assets/three-timer-guide.mp4)
