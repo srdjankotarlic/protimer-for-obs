@@ -2,7 +2,11 @@
 
 A timer source and control dock for OBS Studio. Run up to three timers, give a speaker another minute and advance your rundown without putting controls on the program feed.
 
-**0.4.1 evaluation prerelease** · **[GitHub Sponsors · $3 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=700558)** · or [itch.io](https://srdjankotarlic.itch.io/protimer-for-obs?utm_source=github&utm_medium=referral&utm_campaign=protimer_for_obs&utm_content=readme)
+**0.4.1 evaluation prerelease**
+
+1. **[GitHub Sponsors · $3 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=700558)** — use your personal GitHub account. Your download invitation may take some time to arrive.
+2. **[itch.io · Instant download](https://srdjankotarlic.itch.io/protimer-for-obs?utm_source=github&utm_medium=referral&utm_campaign=protimer_for_obs&utm_content=readme)** — get your files as soon as payment is confirmed. No GitHub account or invitation needed.
+3. [Gumroad](https://kotagimna.gumroad.com/l/protimer-for-obs) — another option if neither checkout works for you.
 
 [See the 18-second demo and try the browser preview](https://srdjankotarlic.github.io/protimer-for-obs/)
 
@@ -34,8 +38,9 @@ Both platforms include the same dock and a separate Control window. Mac also emb
 
 ## Downloads and test coverage
 
-1. **[GitHub Sponsors · $3 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=700558)** — use a personal GitHub account. Accept the private repository invitation, then [open your downloads](https://github.com/protimer-downloads/protimer-for-obs-installers/releases/tag/v0.4.1).
-2. **[itch.io](https://srdjankotarlic.itch.io/protimer-for-obs?utm_source=github&utm_medium=referral&utm_campaign=protimer_for_obs&utm_content=install)** — no GitHub account needed. Use the download link in your receipt.
+1. **[GitHub Sponsors](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=700558)** — wait for the invitation and accept it with the personal account you used to pay. Then [open your downloads](https://github.com/protimer-downloads/protimer-for-obs-installers/releases/tag/v0.4.1).
+2. **[itch.io · Instant download](https://srdjankotarlic.itch.io/protimer-for-obs?utm_source=github&utm_medium=referral&utm_campaign=protimer_for_obs&utm_content=install)** — download on the confirmation page immediately after payment or use the link in your receipt.
+3. [Gumroad](https://kotagimna.gumroad.com/l/protimer-for-obs) — if you use this alternative, keep the download link in your receipt.
 
 A single US$3 payment includes both installer ZIPs and the matching source archive. This plugin is sold separately from the [standalone ProTimer app](https://github.com/srdjankotarlic/protimer). The builds were tested with OBS Studio 33.0.2. Your system may restrict installation.
 
