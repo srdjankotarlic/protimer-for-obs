@@ -34,10 +34,8 @@ Windows x64 prerelease. Automated installation, upgrade, OBS and uninstall check
 
 ProTimer for OBS is independent of OBS Studio and separate from standalone ProTimer.
 
-### Test conditions
+### Windows testing update
 
-The Windows Server test machine used software rendering. During a three-source recording at 960 × 540, OBS reported 150 delayed frames out of 428. All three timers advanced during playback. A second Windows Server machine recorded three standard OBS text sources, three ProTimer inputs and one combined ProTimer input twice each. OBS reported two rendering delays in 958 frames with standard text and none across 1,914 ProTimer frames. All three configurations experienced some encoder skips. The machines and workloads differed. Performance with a dedicated Windows GPU remains unverified. Rehearse on the computer that will run the event.
-
-The $6 purchase includes both installer packages and the matching source archive. [Verify download checksums](SHA256SUMS.txt).
+[Read the 0.4.1 stress test findings and current download status](WINDOWS-TESTING.md). The new build fixes the receive queue and digit timing. Maximum-load CPU-only tests still exceed the frame budget. The store downloads remain at 0.4.0 pending replacement.
 
 [Watch the independent timer walkthrough](https://srdjankotarlic.github.io/protimer-for-obs/assets/three-timer-guide.mp4)
