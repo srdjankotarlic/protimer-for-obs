@@ -1,6 +1,6 @@
 # ProTimer for OBS 0.4.1 · Setup
 
-This prerelease was tested with OBS Studio 33.0.2. One US$6 purchase includes the Apple Silicon Mac installer, the Windows x64 installer and a separate archive of the matching source code.
+This prerelease was tested with OBS Studio 33.0.2. One US$3 purchase includes the Apple Silicon Mac installer, the Windows x64 installer and a separate archive of the matching source code.
 
 ## Install
 
