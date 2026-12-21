@@ -2,7 +2,7 @@
 
 A timer source and control dock for OBS Studio. Run up to three timers, give a speaker another minute and advance your rundown without putting controls on the program feed.
 
-**0.4.1 prerelease · US$3** &nbsp; [Gumroad](https://kotagimna.gumroad.com/l/protimer-for-obs) · [itch.io](https://srdjankotarlic.itch.io/protimer-for-obs)
+**0.4.1 prerelease · US$3** &nbsp; [Gumroad](https://kotagimna.gumroad.com/l/protimer-for-obs) · [itch.io](https://srdjankotarlic.itch.io/protimer-for-obs?utm_source=github&utm_medium=referral&utm_campaign=protimer_for_obs&utm_content=readme_1)
 
 [See the 18-second demo and try the browser preview](https://srdjankotarlic.github.io/protimer-for-obs/)
 
