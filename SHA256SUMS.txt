@@ -1,3 +1,3 @@
-8a3e8a51592e63d5c83957192007a60b57026dec72bae06762ee0ac0b434a2ff  ProTimer-for-OBS-0.4.0-Mac-Apple-Silicon.zip
-20d4a5e586937330a340a3e7471555b94e043f60273256e870b716608e654b9d  ProTimer-for-OBS-0.4.0-Windows-x64.zip
-3e9db15ab79fa0431563e332e13eaf2e50edb00c8aae2a0088666de5fac732e6  ProTimer-for-OBS-0.4.0-source.zip
+d8e3fcab8e44ab4157ab89c1ff4ffbef5b4b3ae870df8bd07f388f219567f842  ProTimer-for-OBS-0.4.1-Mac-Apple-Silicon.zip
+b39d41fb5dd3e2b826e4ba54b102fbec756fd6fa2977bb89ad0b970e39fc8460  ProTimer-for-OBS-0.4.1-Windows-x64.zip
+4951431d719ee9f8e961c93f8de651d319141be88410e820d1bb7b19641f9868  ProTimer-for-OBS-0.4.1-source.zip

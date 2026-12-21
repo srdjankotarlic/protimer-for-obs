@@ -2,11 +2,13 @@
 
 A timer source and control dock for OBS Studio. Run up to three timers, give a speaker another minute and advance your rundown without putting controls on the program feed.
 
-**0.4.0 prerelease · US$6** &nbsp; [Gumroad](https://kotagimna.gumroad.com/l/protimer-for-obs) · [itch.io](https://srdjankotarlic.itch.io/protimer-for-obs)
+**0.4.1 prerelease · US$6** &nbsp; [Gumroad](https://kotagimna.gumroad.com/l/protimer-for-obs) · [itch.io](https://srdjankotarlic.itch.io/protimer-for-obs)
 
 [See the 18-second demo and try the browser preview](https://srdjankotarlic.github.io/protimer-for-obs/)
 
-[Installation, routing and recovery guide](SETUP.md)
+[Installation, routing and recovery guide](SETUP.md) · [Windows stress test results](WINDOWS-TESTING.md) · [Verify download checksums](SHA256SUMS.txt)
+
+**For evaluation.** This prerelease is not qualified for live production. The Windows tests used CPU rendering and heavy workloads caused missed frames and scene cuts. Physical Windows GPU performance remains unverified.
 
 ![Live countdown adjusted by one minute](assets/add-minute.gif)
 
@@ -24,18 +26,22 @@ All ProTimer sources in one OBS session share T1, T2 and T3. Choose what goes on
 
 Both platforms include the same dock and a separate Control window. Mac also embeds the full controls in source Properties. Windows uses the standard OBS Properties panel.
 
-## Prerelease
+## Changes in 0.4.1
 
-The US$6 package covers Mac and Windows. Check [current availability and installer notes](https://srdjankotarlic.github.io/protimer-for-obs/#price) before buying.
+- Each countdown uses its own deadline, correcting a display delay of up to nearly one second when starting between whole seconds.
+- The hidden Control window redraws less often while timer commands and rundown cues continue to run.
+- The Windows video receive buffer is limited to 1 MiB to prevent unbounded queue growth under heavy load.
 
-The Mac prerelease targets Apple Silicon and has been tested locally with OBS Studio 33.0.2. It has no Apple Developer ID signature or notarization.
+## Downloads and test coverage
 
-Windows x64 prerelease. Automated installation, upgrade, OBS and uninstall checks passed on Windows Server 2022 x64 with OBS Studio 33.0.2. The installer is unsigned. Your system may block installation. Rehearse with your own scene collection before using ProTimer live.
+One US$6 purchase includes both installer ZIPs and the matching source archive. The builds were tested with OBS Studio 33.0.2. Your system may restrict installation.
 
-ProTimer for OBS is independent of OBS Studio and separate from standalone ProTimer.
+**Apple Silicon Mac, macOS 13 or later.** The installer uses a local signature without Apple Developer ID or notarization. A local recording test with three 1080p sources and 500 scene changes logged no rendering skips in 3,649 frames and one encoder skip.
 
-### Windows testing update
+**Windows x64.** The installer is unsigned. Automated checks covered installation, upgrade, timer controls, recording, playback and uninstall on Windows Server 2022 virtual machines. In a 626.8-second CPU-only test with three 4K inputs and 1080p60 recording, OBS reported 91.4% rendering lag and 16.6% encoding skips. The recording showed 365 of 400 requested cuts. The final run exited cleanly. A separate diagnostic run timed out while finishing a recording.
 
-[Read the 0.4.1 stress test findings and current download status](WINDOWS-TESTING.md). The new build fixes the receive queue and digit timing. Maximum-load CPU-only tests still exceed the frame budget. The store downloads remain at 0.4.0 pending replacement.
+Read the [Windows test conditions and limitations](WINDOWS-TESTING.md). Rehearse on the target machine and keep an independent timer available.
 
 [Watch the independent timer walkthrough](https://srdjankotarlic.github.io/protimer-for-obs/assets/three-timer-guide.mp4)
+
+ProTimer for OBS is independent of OBS Studio and separate from standalone ProTimer.
