@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a0f14">
+<title>ProTimer for OBS — Three timers. One dock.</title>
+<meta name="description" content="Run a countdown, stopwatch or clock in OBS Studio. Give a speaker another minute, cue the next segment and keep controls off the program feed.">
+<link rel="canonical" href="https://srdjankotarlic.github.io/protimer-for-obs/">
+<meta property="og:title" content="ProTimer for OBS — Three timers. One dock.">
+<meta property="og:description" content="Adjust a countdown during a live show, run a speaker rundown and keep controls off the program feed.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://srdjankotarlic.github.io/protimer-for-obs/assets/share.png">
+<meta property="og:image:alt" content="The ProTimer dock with Start, Restart, Reset and quick time adjustments">
+<meta property="og:url" content="https://srdjankotarlic.github.io/protimer-for-obs/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="launch.js"></script>
+<script defer src="demo.js"></script>
+</head>
+<body id="top">
+<header class="wrap bar">
+  <a class="brand" href="#top"><img src="assets/mark.svg" width="31" height="31" alt=""><span><b>ProTimer</b> for OBS</span></a>
+  <nav aria-label="Main">
+    <a href="#film">Video</a><a href="#setup">Setup</a><a href="#faq">FAQ</a>
+    <a class="purchase" href="#price"><span data-action>Availability</span> · $6</a>
+  </nav>
+</header>
+<main>
+<section class="hero wrap">
+  <div class="intro">
+    <div class="label stripe">OBS Studio plugin</div>
+    <h1>Three timers.<br><em>One dock.</em></h1>
+    <p>Give a speaker another minute without stopping the countdown. Keep the controls in OBS and the timer on the program feed.</p>
+    <div class="actions">
+      <a class="button" id="watch" href="#film"><svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M3 1l12 7L3 15z"/></svg>Watch the demo <span>18s</span></a>
+      <a class="more" href="#price"><span data-action>Availability</span> · $6 <span aria-hidden="true">↓</span></a>
+    </div>
+  </div>
+  <div class="sim" hidden>
+    <div class="label sim-head"><span>Interactive preview</span><span>Browser demo</span></div>
+    <div class="console" role="group" aria-label="Browser timer demo">
+      <div class="targets" role="group" aria-label="Choose a timer">
+        <button type="button" aria-pressed="true" data-timer="0">T1<span>Countdown</span></button>
+        <button type="button" aria-pressed="false" data-timer="1">T2<span>Stopwatch</span></button>
+        <button type="button" aria-pressed="false" data-timer="2">T3<span>Clock</span></button>
+      </div>
+      <div class="readout">
+        <div id="status" class="label" role="status">T1 · Ready</div>
+        <div id="digits" role="timer" aria-live="off">10:00</div>
+        <div class="ruler" aria-hidden="true"></div>
+      </div>
+      <div class="transport">
+        <button type="button" id="start">Start</button><button type="button" id="reset">Reset</button><button type="button" id="add">+1m</button>
+      </div>
+    </div>
+    <p class="hint">Start T1, then try T2. Both can run at the same time.</p>
+  </div>
+  <noscript><img class="dock" width="337" height="256" src="assets/dock.png" alt="ProTimer dock in OBS"></noscript>
+</section>
+<section class="wrap duo feature" id="film">
+  <div>
+    <div class="label stripe">On the headset</div>
+    <h2>“One more minute?”</h2>
+    <p>There are eight seconds left. Tap <strong>+1m</strong> and the speaker sees 1:08. When they wrap, hit <strong>Next</strong> to start the keynote from your rundown.</p>
+    <p>Watch the operator controls and the clean source output side by side.</p>
+  </div>
+  <div class="media">
+    <video id="promo" preload="none" controls playsinline poster="assets/poster.png" width="1920" height="1080" aria-label="ProTimer control panel and timer output demonstration" aria-describedby="description">
+      <source src="assets/protimer-for-obs.mp4" type="video/mp4">
+      <a href="assets/protimer-for-obs.mp4">Download the demo video</a>
+    </video>
+    <details id="description"><summary>Video description</summary>
+      <p>Instrumental music. The countdown is red. The operator clicks +1m, increasing the remaining time from 0:08 to 1:08. It turns amber. Next starts the keynote at 25:00. The OBS dock appears with timer selection and transport buttons. Choose Docks → ProTimer to open it. ProTimer for OBS costs US$6.</p>
+    </details>
+  </div>
+</section>
+<section class="wrap duo feature" id="setup">
+  <div>
+    <div class="label stripe">After installation</div>
+    <h2>Next to your mixer.</h2>
+    <ol>
+      <li><strong>Add the source.</strong><br>Open a rehearsal scene. Choose <b>Sources → + → ProTimer</b>, then <b>Create new → OK</b>.</li>
+      <li><strong>Place the dock.</strong><br>Choose <b>Docks → ProTimer</b>. Drag the title bar beside Audio Mixer or leave the panel floating. Open <b>Control ↗</b> for the full rundown.</li>
+      <li><strong>Choose what goes on air.</strong><br>In Properties, set <b>Show in this source</b>. In the dock, select T1, T2 or T3 to control it. Changing tabs keeps your output selection in place.</li>
+    </ol>
+  </div>
+  <figure>
+    <img src="assets/in-obs.png" class="dock" width="628" height="283" alt="The ProTimer dock in OBS showing T1 ready at ten minutes, Start, Restart, Reset, time adjustments and Blackout">
+    <figcaption class="label">OBS Studio <span> / </span> Sources + ProTimer</figcaption>
+  </figure>
+</section>
+<section class="wrap duo feature" id="faq">
+  <div><div class="label stripe">Operator notes</div><h2>Before you go live.</h2></div>
+  <div class="answers">
+    <details open><summary>Does each source get its own timer?</summary><p>All ProTimer sources in one OBS session share T1, T2 and T3. Renaming a source “ProTimer 2” does not select T2. Enable the timers you need and choose what each source shows. Group commands can affect multiple timers. Blackout applies to every ProTimer source.</p></details>
+    <details><summary>Are the controls the same on Mac and Windows?</summary><p>Both platforms include the same dock and a separate Control window. Mac also embeds the full controls in source Properties. Windows uses the standard OBS Properties panel.</p></details>
+    <details><summary>Can I put a timer over live video?</summary><p>Yes. Use the transparent background, then resize and position the source in OBS. The dock and control window stay separate from the source output.</p></details>
+    <details><summary>What happens when I press Restart?</summary><p>Restart returns to the starting time and begins counting immediately. Reset returns to the starting time and waits for Start. Use the time adjustments to make changes while the timer runs.</p></details>
+    <details><summary>Can I prepare a speaker schedule?</summary><p>Open Control and use the rundown to list names and durations. You can paste rows from a spreadsheet, with the name first and the duration second. Rundown commands use T1.</p></details>
+    <details><summary>Which languages can I choose?</summary><p>The interface opens in English. You can switch to Serbian, German, French, Simplified Chinese, Korean, Italian, Spanish, Portuguese, Japanese, Russian or Dutch. Some labels and help text remain in English.</p></details>
+  </div>
+</section>
+<section class="wrap price" id="price">
+  <div><div class="label">ProTimer for OBS</div><h2>US$6</h2></div>
+  <div>
+    <div class="label" id="release">Availability</div>
+    <p><strong>One purchase covers Mac and Windows.</strong></p>
+    <p id="mac">Mac prerelease for Apple Silicon. Tested locally with OBS Studio 33.0.2. No Apple Developer ID signature or notarization.</p>
+    <p id="windows">Windows x64 prerelease. Automated installation, upgrade, OBS and uninstall checks passed on Windows Server 2022 x64 with OBS Studio 33.0.2. The installer is unsigned.</p>
+    <p>Your system may block installation. Test the plugin in a rehearsal scene before production use.</p>
+    <p id="pending">Store links will appear here when the installers are available.</p>
+    <div id="stores"></div>
+  </div>
+</section>
+</main>
+<footer class="wrap">
+  <a class="brand" href="#top"><img src="assets/mark.svg" width="27" height="27" alt=""><span><b>ProTimer</b> for OBS</span></a>
+  <span>Independent plugin for OBS Studio. Separate from standalone ProTimer.</span>
+</footer>
+</body>
+</html>
