@@ -2,7 +2,7 @@
 
 A timer source and control dock for OBS Studio. Run up to three timers, give a speaker another minute and advance your rundown without putting controls on the program feed.
 
-**0.4.1 prerelease · US$3** &nbsp; [Gumroad](https://kotagimna.gumroad.com/l/protimer-for-obs) · [itch.io](https://srdjankotarlic.itch.io/protimer-for-obs?utm_source=github&utm_medium=referral&utm_campaign=protimer_for_obs&utm_content=readme_1)
+**0.4.1 evaluation prerelease** · **[GitHub Sponsors · $3 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=700558)** · or [itch.io](https://srdjankotarlic.itch.io/protimer-for-obs?utm_source=github&utm_medium=referral&utm_campaign=protimer_for_obs&utm_content=readme)
 
 [See the 18-second demo and try the browser preview](https://srdjankotarlic.github.io/protimer-for-obs/)
 
@@ -34,7 +34,12 @@ Both platforms include the same dock and a separate Control window. Mac also emb
 
 ## Downloads and test coverage
 
-A single US$3 payment on either store includes both installer ZIPs and the matching source archive. The builds were tested with OBS Studio 33.0.2. Your system may restrict installation.
+1. **[GitHub Sponsors · $3 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=700558)** — use a personal GitHub account. Accept the private repository invitation, then [open your downloads](https://github.com/protimer-downloads/protimer-for-obs-installers/releases/tag/v0.4.1).
+2. **[itch.io](https://srdjankotarlic.itch.io/protimer-for-obs?utm_source=github&utm_medium=referral&utm_campaign=protimer_for_obs&utm_content=install)** — no GitHub account needed. Use the download link in your receipt.
+
+A single US$3 payment includes both installer ZIPs and the matching source archive. This plugin is sold separately from the [standalone ProTimer app](https://github.com/srdjankotarlic/protimer). The builds were tested with OBS Studio 33.0.2. Your system may restrict installation.
+
+Already paid? Use your original GitHub invitation, itch.io receipt or Gumroad library.
 
 **Apple Silicon Mac, macOS 13 or later.** The installer uses a local signature without Apple Developer ID or notarization. A local recording test with three 1080p sources and 500 scene changes logged no rendering skips in 3,649 frames and one encoder skip.
 
