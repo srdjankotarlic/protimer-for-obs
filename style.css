@@ -81,10 +81,12 @@ li:before{content:counter(steps,decimal-leading-zero);font:500 16px var(--mono);
 .price h2{font-size:clamp(80px,9vw,142px);margin:12px 0 0}
 .price .label,.price p{color:inherit}
 .price strong{color:inherit}.price p{margin-top:.65em;font-weight:570}
-#stores{display:flex;flex-wrap:wrap;gap:12px}
+#stores{display:grid;justify-items:start;gap:14px}
+#stores span{font-size:.93em;max-width:46ch}
+#stores a:not(.button){text-decoration:underline;text-underline-offset:.2em;font-weight:650}
 #stores:not(:empty){margin-top:26px}
-#stores a{color:var(--ink);background:var(--bg);font-weight:700}
-#stores a:hover{background:#243548}
+#stores .button{color:var(--ink);background:var(--bg);font-weight:700}
+#stores .button:hover{background:#243548}
 footer{padding-block:46px;font-size:14px;color:var(--body)}
 footer .brand{font-size:19px;color:var(--ink)}
 @media(max-width:1050px){.actions{font-size:14px;gap:16px}.hero{gap:3%}.wrap{width:91%}.label{font-size:12px}.targets button{flex-direction:column;gap:.2em}.targets .running:after{display:none}.feature{gap:4%}}
