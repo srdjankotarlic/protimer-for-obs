@@ -1,5 +1,9 @@
 # ProTimer for OBS
 
+<p align="center">
+  <img src="assets/logo.png" width="176" alt="ProTimer for OBS logo">
+</p>
+
 A timer source and control dock for OBS Studio. Run up to three timers, give a speaker another minute and advance your rundown without putting controls on the program feed.
 
 **0.4.1 evaluation prerelease**
@@ -13,6 +17,8 @@ A timer source and control dock for OBS Studio. Run up to three timers, give a s
 [Installation, routing and recovery guide](SETUP.md) · [Windows stress test results](WINDOWS-TESTING.md) · [Verify download checksums](SHA256SUMS.txt)
 
 **For evaluation.** This prerelease is not qualified for live production. The Windows tests used CPU rendering and heavy workloads caused missed frames and scene cuts. Physical Windows GPU performance remains unverified.
+
+![A ProTimer countdown over a camera shot on the OBS program feed](assets/on-air.webp)
 
 ![Live countdown adjusted by one minute](assets/add-minute.gif)
 
